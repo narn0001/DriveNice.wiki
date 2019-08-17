@@ -1,5 +1,4 @@
-## DriveNice iOS application 
-uses GPS signal and CoreLocation framework to get speed and location.
+DriveNice uses GPS signal and CoreLocation framework to get speed and location.
 Sending location to OpenStreetMap over Internet it gets Speed Limit information
 Using speed it calculates Acceleration
 All three type of values are shown on screen and pronounced with Text-to-Speech engine
